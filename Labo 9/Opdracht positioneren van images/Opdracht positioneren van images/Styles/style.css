@@ -1,32 +1,21 @@
-
-
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+main {
+    margin: 0 10px; /* Marge links en rechts */
 }
 
 article {
-    margin: 10px;             
-    padding: 10px;
-    border: 1px solid black;
-    overflow: hidden;         
-}
-
-article h2 {
-    margin-top: 0;
-}
-
-article p {
-    margin: 0;
     font-size: 1.25em;
+    margin-bottom: 10px; /* Marge tussen artikels */
+    display: flow-root; /* Clearfix voor de floats */
 }
 
+/* Afbeeldingen in oneven artikels naar links */
 article:nth-of-type(odd) img {
     float: left;
-    margin-right: 10px;       
+    margin-right: 10px; /* Marge tussen tekst en foto */
 }
 
+/* Afbeeldingen in even artikels naar rechts */
 article:nth-of-type(even) img {
     float: right;
-    margin-left: 10px;        
+    margin-left: 10px; /* Marge tussen tekst en foto */
 }

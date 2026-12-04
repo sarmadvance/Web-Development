@@ -1,0 +1,64 @@
+/* Reset voor nette afmetingen */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* De rij bepaalt hoe de blokken verdeeld worden */
+.row {
+    display: grid;
+    gap: 15px; /* Ruimte tussen de blokken */
+    
+    /* STANDAARD (Mobile): 1 kolom */
+    grid-template-columns: 1fr; 
+}
+
+/* Opmaak van de blokken */
+.box {
+    height: 180px; /* Op mobiel zijn ze breder dan hoog */
+}
+
+.light {
+    background-color: #e2e8f0; /* Lichtgrijs */
+}
+
+.dark {
+    background-color: #a0aec0; /* Donkergrijs */
+}
+
+
+/* =========================================
+   TABLET (vanaf 768px): 2 kolommen
+   ========================================= */
+@media (min-width: 768px) {
+    .row {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .box {
+        height: 200px; /* Iets vierkanter op tablet */
+    }
+}
+
+/* =========================================
+   DESKTOP (vanaf 992px): 4 kolommen
+   ========================================= */
+@media (min-width: 992px) {
+    .row {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .box {
+        height: 200px; /* Vierkante blokken op desktop */
+    }
+}

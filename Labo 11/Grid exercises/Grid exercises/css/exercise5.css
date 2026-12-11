@@ -1,0 +1,65 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, auto);
+
+    /* 3 kolommen x 5 rijen, met spans via areas */
+    grid-template-areas:
+        "b1 b1 b1"
+        "b2 b3 b4"
+        "b2 b5 b5"
+        "b6 b6 b7"
+        "b8 b8 b8";
+
+    /* witruimte tussen de blokken i.p.v. margins */
+    gap: 5px;
+    background-color: white;
+}
+
+.container .block{
+    padding:20px;
+    color: white;
+    font-size: 4em;
+    font-weight:bold;
+    text-align:center;
+}
+
+.block.block1{
+    grid-area: b1;
+    background-color: #a23b5a;
+}
+
+.block.block2{
+    grid-area: b2;
+    background-color: #6b6b9c;
+}
+
+.block.block3{
+    grid-area: b3;
+    background-color: #6f8fbf;
+}
+
+.block.block4{
+    grid-area: b4;
+    background-color: #b3e0dc;
+}
+
+.block.block5{
+    grid-area: b5;
+    background-color: #c49ad4;
+}
+
+.block.block6{
+    grid-area: b6;
+    background-color: #a23b5a;
+}
+
+.block.block7{
+    grid-area: b7;
+    background-color: #6b6b9c;
+}
+
+.block.block8{
+    grid-area: b8;
+    background-color: #7f9bce;
+}
